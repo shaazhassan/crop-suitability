@@ -1,0 +1,74 @@
+India crop production data — initial coverage audit
+Source file: data\raw\district_crop_production_1997.csv
+Columns: State_Name, District_Name, Crop_Year, Season, Crop, Area, Production
+Selected state: Karnataka
+Rows in selected districts: 2663
+
+Districts:
+- HASSAN: 895 rows; years 1997–2014 (18 years); seasons=Kharif, Rabi, Summer, Whole Year; unique crop labels=55
+  Most recorded labels: Ragi (54), Rice (54), Maize (53), Sunflower (44), Dry chillies (36), Horse-gram (36), Groundnut (35), Jowar (35), Moong(Green Gram) (33), Urad (32), Potato (29), Onion (23), Gram (19), Arhar/Tur (18), Black pepper (18)
+- MYSORE: 832 rows; years 1997–2014 (18 years); seasons=Kharif, Rabi, Summer, Whole Year; unique crop labels=56
+  Most recorded labels: Maize (54), Ragi (54), Rice (50), Jowar (48), Dry chillies (36), Sunflower (36), Horse-gram (35), Groundnut (34), Moong(Green Gram) (33), Urad (31), Cotton(lint) (20), Gram (19), Arhar/Tur (18), Black pepper (18), Dry ginger (18)
+- TUMKUR: 936 rows; years 1997–2014 (18 years); seasons=Kharif, Rabi, Summer, Whole Year; unique crop labels=58
+  Most recorded labels: Maize (54), Ragi (54), Rice (54), Sunflower (49), Jowar (38), Dry chillies (36), Groundnut (36), Horse-gram (36), Onion (35), Potato (34), Moong(Green Gram) (30), Cotton(lint) (24), Urad (20), Gram (19), Arhar/Tur (18)
+
+Crop-season labels with >= 20 records in the three districts:
+- Arecanut / Whole Year: 48
+- Arhar/Tur / Kharif: 54
+- Bajra / Kharif: 25
+- Banana / Whole Year: 36
+- Black pepper / Whole Year: 48
+- Cardamom / Whole Year: 20
+- Cashewnut / Whole Year: 20
+- Castor seed / Kharif: 51
+- Coconut / Whole Year: 51
+- Coriander / Whole Year: 53
+- Cotton(lint) / Kharif: 36
+- Dry chillies / Kharif: 27
+- Dry chillies / Rabi: 30
+- Dry chillies / Summer: 27
+- Dry chillies / Whole Year: 24
+- Dry ginger / Kharif: 24
+- Dry ginger / Whole Year: 30
+- Garlic / Whole Year: 33
+- Gram / Rabi: 51
+- Groundnut / Kharif: 54
+- Groundnut / Rabi: 44
+- Horse-gram / Kharif: 53
+- Horse-gram / Rabi: 54
+- Jowar / Kharif: 53
+- Jowar / Rabi: 49
+- Maize / Kharif: 54
+- Maize / Rabi: 54
+- Maize / Summer: 53
+- Moong(Green Gram) / Kharif: 51
+- Moong(Green Gram) / Rabi: 45
+- Niger seed / Kharif: 51
+- Onion / Kharif: 29
+- Onion / Whole Year: 21
+- Other  Rabi pulses / Rabi: 45
+- Other Kharif pulses / Kharif: 48
+- Potato / Kharif: 30
+- Ragi / Kharif: 54
+- Ragi / Rabi: 54
+- Ragi / Summer: 54
+- Rapeseed &Mustard / Rabi: 25
+- Rice / Kharif: 54
+- Rice / Rabi: 50
+- Rice / Summer: 54
+- Sesamum / Kharif: 51
+- Small millets / Kharif: 31
+- Soyabean / Kharif: 29
+- Sugarcane / Whole Year: 48
+- Sunflower / Kharif: 51
+- Sunflower / Rabi: 43
+- Sunflower / Summer: 35
+- Sweet potato / Whole Year: 37
+- Tapioca / Whole Year: 23
+- Tobacco / Whole Year: 43
+- Turmeric / Whole Year: 51
+- Urad / Kharif: 48
+- Urad / Rabi: 35
+
+Distinct year values across the selected districts: 18
+Note: these are area/production observations; yield must be derived as production / area after checking units and zero/missing values.

@@ -1,0 +1,225 @@
+{
+  "feature_columns": [
+    "district",
+    "season",
+    "crop",
+    "latitude",
+    "longitude",
+    "district_area_km2",
+    "clim_t2m_past3_mean",
+    "clim_t2m_prev1",
+    "clim_t2m_max_past3_mean",
+    "clim_t2m_max_prev1",
+    "clim_t2m_min_past3_mean",
+    "clim_t2m_min_prev1",
+    "clim_rh2m_past3_mean",
+    "clim_rh2m_prev1",
+    "clim_prectotcorr_past3_mean",
+    "clim_prectotcorr_prev1",
+    "clim_gwettop_past3_mean",
+    "clim_gwettop_prev1",
+    "clim_gwetroot_past3_mean",
+    "clim_gwetroot_prev1",
+    "clim_years_available",
+    "sat_ndvi_past3_mean",
+    "sat_ndvi_prev1",
+    "sat_evi_past3_mean",
+    "sat_evi_prev1",
+    "sat_ndmi_past3_mean",
+    "sat_ndmi_prev1",
+    "sat_scene_area_coverage_pct_past3_mean",
+    "sat_scene_area_coverage_pct_prev1",
+    "sat_clear_area_coverage_pct_past3_mean",
+    "sat_clear_area_coverage_pct_prev1",
+    "sat_years_available",
+    "history_yield_mean_3y",
+    "history_yield_prev1",
+    "history_years_available"
+  ],
+  "numeric_columns": [
+    "latitude",
+    "longitude",
+    "district_area_km2",
+    "clim_t2m_past3_mean",
+    "clim_t2m_prev1",
+    "clim_t2m_max_past3_mean",
+    "clim_t2m_max_prev1",
+    "clim_t2m_min_past3_mean",
+    "clim_t2m_min_prev1",
+    "clim_rh2m_past3_mean",
+    "clim_rh2m_prev1",
+    "clim_prectotcorr_past3_mean",
+    "clim_prectotcorr_prev1",
+    "clim_gwettop_past3_mean",
+    "clim_gwettop_prev1",
+    "clim_gwetroot_past3_mean",
+    "clim_gwetroot_prev1",
+    "clim_years_available",
+    "sat_ndvi_past3_mean",
+    "sat_ndvi_prev1",
+    "sat_evi_past3_mean",
+    "sat_evi_prev1",
+    "sat_ndmi_past3_mean",
+    "sat_ndmi_prev1",
+    "sat_scene_area_coverage_pct_past3_mean",
+    "sat_scene_area_coverage_pct_prev1",
+    "sat_clear_area_coverage_pct_past3_mean",
+    "sat_clear_area_coverage_pct_prev1",
+    "sat_years_available",
+    "history_yield_mean_3y",
+    "history_yield_prev1",
+    "history_years_available"
+  ],
+  "categorical_columns": [
+    "district",
+    "season",
+    "crop"
+  ],
+  "training_max_year": 2011,
+  "latest_feature_year": 2014,
+  "raw_model": "crop_yield_model.joblib",
+  "relative_model": "crop_relative_model.joblib",
+  "dashboard_ranking": "raw predicted yield divided by crop-season median calculated on training rows; the direct relative-index model is experimental and not used for the dashboard ranking",
+  "crop_season_training_medians": [
+    {
+      "season": "Kharif",
+      "crop": "Arhar/Tur",
+      "median_yield_t_ha": 0.4298827809201544
+    },
+    {
+      "season": "Kharif",
+      "crop": "Castor seed",
+      "median_yield_t_ha": 0.5804232333155689
+    },
+    {
+      "season": "Kharif",
+      "crop": "Groundnut",
+      "median_yield_t_ha": 0.6354108995805241
+    },
+    {
+      "season": "Kharif",
+      "crop": "Horse-gram",
+      "median_yield_t_ha": 0.47523984394728036
+    },
+    {
+      "season": "Kharif",
+      "crop": "Jowar",
+      "median_yield_t_ha": 1.1277774963437022
+    },
+    {
+      "season": "Kharif",
+      "crop": "Maize",
+      "median_yield_t_ha": 3.1195834459097327
+    },
+    {
+      "season": "Kharif",
+      "crop": "Moong(Green Gram)",
+      "median_yield_t_ha": 0.2934876989869754
+    },
+    {
+      "season": "Kharif",
+      "crop": "Niger seed",
+      "median_yield_t_ha": 0.2632360888705416
+    },
+    {
+      "season": "Kharif",
+      "crop": "Ragi",
+      "median_yield_t_ha": 1.552297230699126
+    },
+    {
+      "season": "Kharif",
+      "crop": "Rice",
+      "median_yield_t_ha": 2.70577339747984
+    },
+    {
+      "season": "Kharif",
+      "crop": "Sesamum",
+      "median_yield_t_ha": 0.5486406553425147
+    },
+    {
+      "season": "Kharif",
+      "crop": "Small millets",
+      "median_yield_t_ha": 0.5204657192443832
+    },
+    {
+      "season": "Kharif",
+      "crop": "Sunflower",
+      "median_yield_t_ha": 0.6109093185118422
+    },
+    {
+      "season": "Kharif",
+      "crop": "Urad",
+      "median_yield_t_ha": 0.2650788211103495
+    },
+    {
+      "season": "Rabi",
+      "crop": "Gram",
+      "median_yield_t_ha": 0.5392835641180012
+    },
+    {
+      "season": "Rabi",
+      "crop": "Groundnut",
+      "median_yield_t_ha": 1.0976744186046512
+    },
+    {
+      "season": "Rabi",
+      "crop": "Horse-gram",
+      "median_yield_t_ha": 0.3909368166809204
+    },
+    {
+      "season": "Rabi",
+      "crop": "Jowar",
+      "median_yield_t_ha": 0.6807228915662651
+    },
+    {
+      "season": "Rabi",
+      "crop": "Maize",
+      "median_yield_t_ha": 2.4929394277220362
+    },
+    {
+      "season": "Rabi",
+      "crop": "Moong(Green Gram)",
+      "median_yield_t_ha": 0.2841614906832298
+    },
+    {
+      "season": "Rabi",
+      "crop": "Ragi",
+      "median_yield_t_ha": 1.273083173387696
+    },
+    {
+      "season": "Rabi",
+      "crop": "Rice",
+      "median_yield_t_ha": 2.2285714285714286
+    },
+    {
+      "season": "Rabi",
+      "crop": "Sunflower",
+      "median_yield_t_ha": 0.6184971098265896
+    },
+    {
+      "season": "Rabi",
+      "crop": "Urad",
+      "median_yield_t_ha": 0.3894891520442562
+    },
+    {
+      "season": "Summer",
+      "crop": "Maize",
+      "median_yield_t_ha": 3.0584904226208574
+    },
+    {
+      "season": "Summer",
+      "crop": "Ragi",
+      "median_yield_t_ha": 1.9125531266080924
+    },
+    {
+      "season": "Summer",
+      "crop": "Rice",
+      "median_yield_t_ha": 2.911280902866901
+    },
+    {
+      "season": "Summer",
+      "crop": "Sunflower",
+      "median_yield_t_ha": 0.791304347826087
+    }
+  ]
+}

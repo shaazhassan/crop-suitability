@@ -1,0 +1,23 @@
+{
+  "retrieved_utc": "2026-12-07T10:45:21Z",
+  "sources": [
+    {
+      "name": "crop_production",
+      "download_url": "https://raw.githubusercontent.com/madanreddy123/r-studio-research-thesis/master/District-wise%2C%20season-wise%20crop%20production%20statistics%20from%201997.csv",
+      "file": "data\\raw\\district_crop_production_1997.csv",
+      "bytes": 15316741,
+      "sha256": "5b2637058ca4aff2ef7c0e0f2f391bca712300d082693b585f489871fd91d520",
+      "note": "Downloaded from a public GitHub mirror of the Ministry of Agriculture/DES data.gov.in resource. The mirror copy is not independently byte-compared with the official download.",
+      "official_landing_page": "https://www.data.gov.in/resource/district-wise-season-wise-crop-production-statistics-1997"
+    },
+    {
+      "name": "district_boundaries",
+      "download_url": "https://www.geoboundaries.org/api/current/gbOpen/IND/ADM2/",
+      "file": "data\\raw\\india_admin2.geojson",
+      "bytes": 48607442,
+      "sha256": "f7d1fdc9f969f3d46866f9f10a5ea1a0f7c4e02bdc0e8cc32e390bbb7bf5d657",
+      "note": "geoBoundaries ADM2 open boundary release; boundary metadata and license are retained alongside the file.",
+      "metadata_file": "data\\raw\\india_admin2_source_metadata.json"
+    }
+  ]
+}

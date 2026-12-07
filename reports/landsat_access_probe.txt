@@ -1,0 +1,17 @@
+AOI districts: Hassan, Mysore, Tumkur
+AOI bounds: 75.5568,11.6756,77.5180,14.3451
+
+2000: 68 scenes returned in first catalog page
+sample=LT05_L2SP_144052_20001221_02_T1 date=2000-12-21T04:50:52.396013Z
+asset keys=qa,ang,red,blue,drad,emis,emsd,lwir,trad,urad,atran,cdist,green,nir08,swir16,swir22,mtl.txt,mtl.xml,cloud_qa,mtl.json,qa_pixel,tilejson,qa_radsat,atmos_opacity,rendered_preview
+red: opened remotely, CRS=EPSG:32643, sample=8697
+nir08: opened remotely, CRS=EPSG:32643, sample=12867
+remote read check=passed
+
+2008: 100 scenes returned in first catalog page
+sample=LT05_L2SP_144052_20081227_02_T1 date=2008-12-27T04:55:50.583006Z
+asset keys=qa,ang,red,blue,drad,emis,emsd,lwir,trad,urad,atran,cdist,green,nir08,swir16,swir22,mtl.txt,mtl.xml,cloud_qa,mtl.json,qa_pixel,tilejson,qa_radsat,atmos_opacity,rendered_preview
+
+2014: 100 scenes returned in first catalog page
+sample=LC08_L2SP_144052_20141228_02_T1 date=2014-12-28T05:11:20.268126Z
+asset keys=qa,ang,red,blue,drad,emis,emsd,trad,urad,atran,cdist,green,nir08,lwir11,swir16,swir22,coastal,mtl.txt,mtl.xml,mtl.json,qa_pixel,tilejson,qa_radsat,qa_aerosol,rendered_preview

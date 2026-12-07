@@ -1,0 +1,250 @@
+{
+  "rows": 1335,
+  "districts": [
+    "Hassan",
+    "Mysore",
+    "Tumkur"
+  ],
+  "years": [
+    1998,
+    2014
+  ],
+  "seasons": [
+    "Kharif",
+    "Rabi",
+    "Summer"
+  ],
+  "crop_support": [
+    {
+      "season": "Kharif",
+      "crop": "Arhar/Tur",
+      "rows": 51
+    },
+    {
+      "season": "Kharif",
+      "crop": "Castor seed",
+      "rows": 51
+    },
+    {
+      "season": "Kharif",
+      "crop": "Groundnut",
+      "rows": 51
+    },
+    {
+      "season": "Kharif",
+      "crop": "Horse-gram",
+      "rows": 50
+    },
+    {
+      "season": "Kharif",
+      "crop": "Jowar",
+      "rows": 50
+    },
+    {
+      "season": "Kharif",
+      "crop": "Maize",
+      "rows": 51
+    },
+    {
+      "season": "Kharif",
+      "crop": "Moong(Green Gram)",
+      "rows": 50
+    },
+    {
+      "season": "Kharif",
+      "crop": "Niger seed",
+      "rows": 51
+    },
+    {
+      "season": "Kharif",
+      "crop": "Ragi",
+      "rows": 51
+    },
+    {
+      "season": "Kharif",
+      "crop": "Rice",
+      "rows": 51
+    },
+    {
+      "season": "Kharif",
+      "crop": "Sesamum",
+      "rows": 51
+    },
+    {
+      "season": "Kharif",
+      "crop": "Small millets",
+      "rows": 31
+    },
+    {
+      "season": "Kharif",
+      "crop": "Sunflower",
+      "rows": 51
+    },
+    {
+      "season": "Kharif",
+      "crop": "Urad",
+      "rows": 47
+    },
+    {
+      "season": "Rabi",
+      "crop": "Gram",
+      "rows": 51
+    },
+    {
+      "season": "Rabi",
+      "crop": "Groundnut",
+      "rows": 41
+    },
+    {
+      "season": "Rabi",
+      "crop": "Horse-gram",
+      "rows": 51
+    },
+    {
+      "season": "Rabi",
+      "crop": "Jowar",
+      "rows": 46
+    },
+    {
+      "season": "Rabi",
+      "crop": "Maize",
+      "rows": 51
+    },
+    {
+      "season": "Rabi",
+      "crop": "Moong(Green Gram)",
+      "rows": 44
+    },
+    {
+      "season": "Rabi",
+      "crop": "Ragi",
+      "rows": 51
+    },
+    {
+      "season": "Rabi",
+      "crop": "Rice",
+      "rows": 47
+    },
+    {
+      "season": "Rabi",
+      "crop": "Sunflower",
+      "rows": 43
+    },
+    {
+      "season": "Rabi",
+      "crop": "Urad",
+      "rows": 35
+    },
+    {
+      "season": "Summer",
+      "crop": "Maize",
+      "rows": 51
+    },
+    {
+      "season": "Summer",
+      "crop": "Ragi",
+      "rows": 51
+    },
+    {
+      "season": "Summer",
+      "crop": "Rice",
+      "rows": 51
+    },
+    {
+      "season": "Summer",
+      "crop": "Sunflower",
+      "rows": 35
+    }
+  ],
+  "dataset_columns": [
+    "district",
+    "year",
+    "season",
+    "crop",
+    "yield_t_ha",
+    "area_ha",
+    "production_t",
+    "latitude",
+    "longitude",
+    "district_area_km2",
+    "clim_t2m_past3_mean",
+    "clim_t2m_prev1",
+    "clim_t2m_max_past3_mean",
+    "clim_t2m_max_prev1",
+    "clim_t2m_min_past3_mean",
+    "clim_t2m_min_prev1",
+    "clim_rh2m_past3_mean",
+    "clim_rh2m_prev1",
+    "clim_prectotcorr_past3_mean",
+    "clim_prectotcorr_prev1",
+    "clim_gwettop_past3_mean",
+    "clim_gwettop_prev1",
+    "clim_gwetroot_past3_mean",
+    "clim_gwetroot_prev1",
+    "clim_years_available",
+    "sat_ndvi_past3_mean",
+    "sat_ndvi_prev1",
+    "sat_evi_past3_mean",
+    "sat_evi_prev1",
+    "sat_ndmi_past3_mean",
+    "sat_ndmi_prev1",
+    "sat_scene_area_coverage_pct_past3_mean",
+    "sat_scene_area_coverage_pct_prev1",
+    "sat_clear_area_coverage_pct_past3_mean",
+    "sat_clear_area_coverage_pct_prev1",
+    "sat_years_available",
+    "history_yield_mean_3y",
+    "history_yield_prev1",
+    "history_years_available"
+  ],
+  "model_inputs": [
+    "district",
+    "season",
+    "crop",
+    "latitude",
+    "longitude",
+    "district_area_km2",
+    "clim_t2m_past3_mean",
+    "clim_t2m_prev1",
+    "clim_t2m_max_past3_mean",
+    "clim_t2m_max_prev1",
+    "clim_t2m_min_past3_mean",
+    "clim_t2m_min_prev1",
+    "clim_rh2m_past3_mean",
+    "clim_rh2m_prev1",
+    "clim_prectotcorr_past3_mean",
+    "clim_prectotcorr_prev1",
+    "clim_gwettop_past3_mean",
+    "clim_gwettop_prev1",
+    "clim_gwetroot_past3_mean",
+    "clim_gwetroot_prev1",
+    "clim_years_available",
+    "sat_ndvi_past3_mean",
+    "sat_ndvi_prev1",
+    "sat_evi_past3_mean",
+    "sat_evi_prev1",
+    "sat_ndmi_past3_mean",
+    "sat_ndmi_prev1",
+    "sat_scene_area_coverage_pct_past3_mean",
+    "sat_scene_area_coverage_pct_prev1",
+    "sat_clear_area_coverage_pct_past3_mean",
+    "sat_clear_area_coverage_pct_prev1",
+    "sat_years_available",
+    "history_yield_mean_3y",
+    "history_yield_prev1",
+    "history_years_available"
+  ],
+  "dataset_file": "data\\processed\\crop_yield_model_dataset.csv",
+  "dataset_sha256": "51f524569e76ab472993e2107806d82a89886d5b4bef39fe7c5d7cebf1557af5",
+  "input_files": [
+    "data\\raw\\district_crop_production_1997.csv",
+    "data\\raw\\nasa_power_monthly.csv",
+    "data\\raw\\landsat_district_season_indices.csv",
+    "data\\processed\\district_locations.csv"
+  ],
+  "weather_monthly_records": 684,
+  "satellite_observations": 150,
+  "satellite_clear_coverage_pct_mean": 64.60048904281298,
+  "target": "production_t / area_ha (tonnes per hectare); crop yield is an observed historical outcome, not a proven counterfactual suitability label.",
+  "leakage_controls": "Weather and Landsat features are trailing seasonal values from years t-1 through t-3. Crop yield history is computed only from records before year t. Same-year area, production, and yield are excluded from predictors."
+}

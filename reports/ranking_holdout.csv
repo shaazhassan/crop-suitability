@@ -1,0 +1,28 @@
+district,year,season,crops_observed,actual_best_crop,predicted_best_crop,top1_hit,top3_hit,history_top1_hit,actual_best_relative_crop,predicted_best_relative_crop,relative_top1_hit,relative_top3_hit,raw_model_relative_top1_hit,raw_model_relative_top3_hit,history_relative_top1_hit,history_relative_top3_hit
+Hassan,2012,Kharif,14,Maize,Maize,True,True,True,Groundnut,Niger seed,False,False,False,False,False,False
+Hassan,2012,Rabi,8,Maize,Maize,True,True,True,Urad,Jowar,False,False,False,True,False,True
+Hassan,2012,Summer,3,Maize,Maize,True,True,True,Maize,Maize,True,True,True,True,True,True
+Hassan,2013,Kharif,14,Maize,Maize,True,True,True,Castor seed,Maize,False,False,False,False,False,True
+Hassan,2013,Rabi,8,Maize,Maize,True,True,True,Urad,Gram,False,True,True,True,True,True
+Hassan,2013,Summer,3,Rice,Maize,False,True,False,Rice,Maize,False,True,False,True,False,True
+Hassan,2014,Kharif,14,Maize,Maize,True,True,True,Arhar/Tur,Maize,False,False,False,True,False,True
+Hassan,2014,Rabi,7,Maize,Maize,True,True,True,Gram,Urad,False,True,False,False,False,False
+Hassan,2014,Summer,3,Maize,Maize,True,True,True,Maize,Maize,True,True,True,True,True,True
+Mysore,2012,Kharif,13,Rice,Maize,False,True,False,Arhar/Tur,Urad,False,False,False,True,False,False
+Mysore,2012,Rabi,7,Maize,Maize,True,True,True,Groundnut,Gram,False,False,False,False,False,False
+Mysore,2012,Summer,3,Maize,Maize,True,True,True,Maize,Rice,False,True,True,True,True,True
+Mysore,2013,Kharif,14,Rice,Rice,True,True,True,Urad,Urad,True,True,False,True,False,True
+Mysore,2013,Rabi,8,Maize,Maize,True,True,True,Urad,Gram,False,True,True,True,False,False
+Mysore,2013,Summer,3,Rice,Maize,False,True,False,Rice,Maize,False,True,False,True,False,True
+Mysore,2014,Kharif,12,Rice,Maize,False,True,True,Sunflower,Arhar/Tur,False,False,False,False,False,False
+Mysore,2014,Rabi,7,Maize,Maize,True,True,True,Maize,Gram,False,False,False,False,False,True
+Mysore,2014,Summer,3,Rice,Maize,False,True,True,Rice,Rice,True,True,True,True,True,True
+Tumkur,2012,Kharif,12,Rice,Rice,True,True,True,Sunflower,Arhar/Tur,False,True,False,True,True,True
+Tumkur,2012,Rabi,8,Maize,Rice,False,True,False,Maize,Jowar,False,False,False,False,False,False
+Tumkur,2012,Summer,4,Maize,Rice,False,True,False,Sunflower,Sunflower,True,True,True,True,True,True
+Tumkur,2013,Kharif,14,Rice,Rice,True,True,True,Castor seed,Sunflower,False,True,False,False,False,False
+Tumkur,2013,Rabi,5,Rice,Maize,False,True,False,Horse-gram,Ragi,False,True,False,True,False,True
+Tumkur,2013,Summer,4,Maize,Maize,True,True,True,Sunflower,Sunflower,True,True,True,True,True,True
+Tumkur,2014,Kharif,14,Rice,Rice,True,True,True,Ragi,Castor seed,False,False,False,False,False,False
+Tumkur,2014,Rabi,6,Maize,Rice,False,True,True,Jowar,Jowar,True,True,True,True,True,True
+Tumkur,2014,Summer,4,Maize,Rice,False,True,True,Sunflower,Sunflower,True,True,True,True,True,True

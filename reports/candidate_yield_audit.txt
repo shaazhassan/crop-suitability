@@ -1,0 +1,75 @@
+Yield target audit (Production / Area)
+Rows in selected districts: 2663; invalid area/production rows: 6
+Units are treated as tonnes/hectare as documented by the source; this must be verified per crop before final target selection.
+
+Crop / season | n | districts represented | median t/ha | p05 | p95 | max
+---|---:|---:|---:|---:|---:|---:
+Arhar/Tur / Kharif | 54 | 3 | 0.428 | 0.220 | 0.813 | 1.455
+Groundnut / Kharif | 54 | 3 | 0.635 | 0.281 | 1.150 | 1.375
+Horse-gram / Rabi | 54 | 3 | 0.392 | 0.203 | 0.637 | 0.733
+Maize / Kharif | 54 | 3 | 3.037 | 1.751 | 4.289 | 4.697
+Maize / Rabi | 54 | 3 | 2.527 | 1.594 | 3.426 | 4.241
+Ragi / Kharif | 54 | 3 | 1.532 | 0.899 | 2.065 | 2.243
+Ragi / Rabi | 54 | 3 | 1.312 | 0.372 | 2.015 | 2.735
+Ragi / Summer | 54 | 3 | 1.879 | 1.148 | 2.207 | 2.328
+Rice / Kharif | 54 | 3 | 2.742 | 2.249 | 3.217 | 3.391
+Rice / Summer | 54 | 3 | 2.937 | 2.339 | 4.365 | 4.431
+Horse-gram / Kharif | 53 | 3 | 0.471 | 0.257 | 0.782 | 0.943
+Jowar / Kharif | 53 | 3 | 1.111 | 0.467 | 1.651 | 1.991
+Maize / Summer | 53 | 3 | 3.092 | 2.030 | 3.606 | 4.762
+Coriander / Whole Year | 52 | 3 | 0.128 | 0.086 | 0.516 | 0.541
+Castor seed / Kharif | 51 | 3 | 0.580 | 0.358 | 1.098 | 1.614
+Coconut / Whole Year | 51 | 3 | 5.610 | 2.671 | 19.686 | 49.850
+Gram / Rabi | 51 | 3 | 0.547 | 0.322 | 0.993 | 1.189
+Moong(Green Gram) / Kharif | 51 | 3 | 0.282 | 0.056 | 0.521 | 1.097
+Niger seed / Kharif | 51 | 3 | 0.247 | 0.160 | 0.433 | 0.525
+Sesamum / Kharif | 51 | 3 | 0.511 | 0.237 | 1.014 | 1.393
+Sunflower / Kharif | 51 | 3 | 0.622 | 0.312 | 0.970 | 1.468
+Turmeric / Whole Year | 51 | 3 | 5.000 | 3.335 | 7.282 | 8.000
+Rice / Rabi | 50 | 3 | 2.267 | 1.811 | 3.367 | 4.111
+Jowar / Rabi | 49 | 3 | 0.635 | 0.383 | 1.126 | 1.663
+Arecanut / Whole Year | 48 | 3 | 5.355 | 0.710 | 10.391 | 11.139
+Black pepper / Whole Year | 48 | 3 | 2.507 | 0.320 | 4.364 | 5.871
+Other Kharif pulses / Kharif | 48 | 3 | 0.492 | 0.276 | 1.057 | 1.204
+Sugarcane / Whole Year | 48 | 3 | 100.700 | 78.233 | 117.800 | 142.500
+Urad / Kharif | 48 | 3 | 0.252 | 0.055 | 0.465 | 0.514
+Other  Rabi pulses / Rabi | 45 | 3 | 0.236 | 0.103 | 0.934 | 1.325
+Groundnut / Rabi | 44 | 3 | 1.098 | 0.762 | 1.683 | 1.711
+Moong(Green Gram) / Rabi | 44 | 3 | 0.284 | 0.180 | 0.448 | 0.500
+Sunflower / Rabi | 43 | 3 | 0.599 | 0.230 | 0.998 | 1.384
+Tobacco / Whole Year | 43 | 3 | 0.689 | 0.364 | 0.999 | 1.057
+Sweet potato / Whole Year | 37 | 3 | 6.571 | 6.089 | 16.961 | 16.964
+Banana / Whole Year | 36 | 3 | 17.370 | 6.519 | 26.441 | 29.424
+Cotton(lint) / Kharif | 36 | 3 | 1.850 | 0.784 | 2.961 | 3.067
+Sunflower / Summer | 35 | 3 | 0.800 | 0.563 | 1.396 | 1.437
+Urad / Rabi | 35 | 3 | 0.400 | 0.133 | 0.600 | 0.667
+Garlic / Whole Year | 33 | 3 | 1.200 | 1.000 | 2.692 | 2.750
+Small millets / Kharif | 31 | 3 | 0.393 | 0.237 | 0.758 | 0.783
+Dry chillies / Rabi | 30 | 3 | 2.367 | 1.644 | 3.955 | 4.956
+Dry ginger / Whole Year | 30 | 3 | 25.217 | 3.175 | 35.232 | 38.422
+Potato / Kharif | 30 | 3 | 6.162 | 1.892 | 10.759 | 11.036
+Onion / Kharif | 29 | 3 | 5.573 | 3.920 | 7.846 | 9.060
+Soyabean / Kharif | 29 | 3 | 0.818 | 0.422 | 1.080 | 1.125
+Dry chillies / Kharif | 27 | 3 | 0.928 | 0.704 | 2.028 | 2.630
+Dry chillies / Summer | 27 | 3 | 3.385 | 1.917 | 6.432 | 8.431
+Bajra / Kharif | 25 | 3 | 0.500 | 0.290 | 1.186 | 1.250
+Rapeseed &Mustard / Rabi | 25 | 3 | 0.269 | 0.206 | 0.330 | 0.400
+Dry chillies / Whole Year | 24 | 3 | 1.473 | 0.366 | 3.009 | 3.206
+Dry ginger / Kharif | 24 | 3 | 13.057 | 1.297 | 13.561 | 13.667
+Tapioca / Whole Year | 23 | 3 | 8.500 | 6.551 | 11.003 | 11.077
+Onion / Whole Year | 21 | 3 | 5.569 | 2.888 | 6.785 | 6.911
+Cashewnut / Whole Year | 20 | 3 | 0.759 | 0.615 | 0.895 | 0.896
+Jowar / Summer | 19 | 2 | 2.000 | 1.300 | 2.484 | 2.653
+Potato / Whole Year | 19 | 3 | 8.960 | 1.940 | 14.039 | 21.750
+Cardamom / Whole Year | 18 | 2 | 0.051 | 0.048 | 0.088 | 0.088
+Potato / Rabi | 17 | 3 | 14.733 | 11.609 | 18.016 | 18.080
+Cotton(lint) / Whole Year | 15 | 3 | 1.525 | 0.764 | 3.042 | 3.786
+Cowpea(Lobia) / Kharif | 15 | 3 | 0.412 | 0.139 | 0.640 | 0.751
+Cowpea(Lobia) / Rabi | 15 | 3 | 0.368 | 0.264 | 0.432 | 0.447
+Potato / Summer | 15 | 3 | 14.500 | 13.092 | 18.547 | 22.000
+Onion / Rabi | 13 | 3 | 7.038 | 6.324 | 10.283 | 10.333
+Onion / Summer | 13 | 3 | 7.853 | 4.973 | 13.844 | 17.111
+Peas & beans (Pulses) / Kharif | 12 | 3 | 6.995 | 5.059 | 9.283 | 9.407
+Peas & beans (Pulses) / Rabi | 12 | 3 | 7.330 | 5.625 | 9.868 | 9.882
+Peas & beans (Pulses) / Summer | 12 | 3 | 7.846 | 4.941 | 8.727 | 8.808
+Rapeseed &Mustard / Kharif | 12 | 2 | 0.263 | 0.141 | 0.328 | 0.365

@@ -1,0 +1,129 @@
+{
+  "model": "ExtraTreesRegressor (500 trees, minimum leaf 3)",
+  "split": {
+    "training_years": [
+      1998,
+      2011
+    ],
+    "test_years": [
+      2012,
+      2014
+    ],
+    "cutoff_exclusive": 2012
+  },
+  "rows": {
+    "train": 1120,
+    "test": 215
+  },
+  "target": "yield_t_ha = crop production tonnes / crop area hectares",
+  "regression_metrics": {
+    "raw_yield_model": {
+      "mae_t_ha": 0.2532403568206623,
+      "rmse_t_ha": 0.37741542154659685,
+      "r2": 0.8827716643135087
+    },
+    "previous_3_year_crop_yield_baseline": {
+      "mae_t_ha": 0.2655686126326517,
+      "rmse_t_ha": 0.39502288878649994,
+      "r2": 0.8717789432229592
+    },
+    "training_median_baseline": {
+      "mae_t_ha": 0.8602418605733837,
+      "rmse_t_ha": 1.2180929596588486,
+      "r2": -0.2211082956655579
+    },
+    "relative_yield_model": {
+      "mae_index": 0.2911045481437694,
+      "rmse_index": 0.40705516157750293,
+      "r2": -0.07012586967755063
+    },
+    "relative_yield_median_100_baseline": {
+      "mae_index": 0.290294719411869,
+      "rmse_index": 0.3940170505678864,
+      "r2": -0.002670788033077187
+    }
+  },
+  "ranking_metrics": {
+    "groups": 27,
+    "top1_match_to_best_observed_crop": 0.6296296296296297,
+    "top3_match_to_best_observed_crop": 1.0,
+    "previous_yield_top1_baseline": 0.7777777777777778
+  },
+  "relative_suitability_metrics": {
+    "groups": 27,
+    "top1_match_to_best_relative_yield_crop": 0.2962962962962963,
+    "top3_match_to_best_relative_yield_crop": 0.6296296296296297,
+    "raw_yield_model_relative_top1": 0.37037037037037035,
+    "raw_yield_model_relative_top3": 0.6666666666666666,
+    "previous_yield_history_relative_top1": 0.37037037037037035,
+    "previous_yield_history_relative_top3": 0.6666666666666666,
+    "definition": "yield / that crop-season training median; higher means a stronger yield relative to that crop-season historical level. Dashboard ranking uses raw-yield ExtraTrees predictions divided by training medians; the direct index regressor is retained only as an experimental comparator."
+  },
+  "top_features": [
+    {
+      "feature": "numeric__history_yield_mean_3y",
+      "importance": 0.3530491035793683
+    },
+    {
+      "feature": "numeric__history_yield_prev1",
+      "importance": 0.31073937553571185
+    },
+    {
+      "feature": "categorical__crop_Maize",
+      "importance": 0.12000681702080016
+    },
+    {
+      "feature": "categorical__crop_Rice",
+      "importance": 0.10118760565756774
+    },
+    {
+      "feature": "categorical__crop_Ragi",
+      "importance": 0.03244121790699618
+    },
+    {
+      "feature": "categorical__season_Summer",
+      "importance": 0.004742640284472156
+    },
+    {
+      "feature": "categorical__crop_Jowar",
+      "importance": 0.0033295696758527337
+    },
+    {
+      "feature": "numeric__clim_prectotcorr_past3_mean",
+      "importance": 0.0031404543297960264
+    },
+    {
+      "feature": "categorical__season_Rabi",
+      "importance": 0.003089739232137075
+    },
+    {
+      "feature": "numeric__clim_t2m_min_prev1",
+      "importance": 0.003040590252727259
+    },
+    {
+      "feature": "numeric__sat_clear_area_coverage_pct_past3_mean",
+      "importance": 0.002898027743680438
+    },
+    {
+      "feature": "numeric__sat_clear_area_coverage_pct_prev1",
+      "importance": 0.002808243916300479
+    },
+    {
+      "feature": "numeric__clim_t2m_prev1",
+      "importance": 0.0026919758694399325
+    },
+    {
+      "feature": "numeric__clim_gwettop_prev1",
+      "importance": 0.002686340892520202
+    },
+    {
+      "feature": "numeric__clim_t2m_max_prev1",
+      "importance": 0.002607072717844195
+    }
+  ],
+  "limits": [
+    "Evaluation is temporal but covers only three districts and three held-out years.",
+    "The best observed crop is only the best among crops recorded as planted; this does not establish counterfactual yield for unplanted crops or prove farm-level suitability.",
+    "Scores describe district-level historical ranking, not a guarantee for a specific field."
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "provider": "NASA POWER",
+  "endpoint": "https://power.larc.nasa.gov/api/temporal/monthly/point",
+  "request_parameters": "T2M,T2M_MAX,T2M_MIN,RH2M,PRECTOTCORR,GWETTOP,GWETROOT",
+  "community": "AG",
+  "period": "1997-2015",
+  "locations": [
+    {
+      "district": "Hassan",
+      "state": "Karnataka",
+      "longitude": "76.1743762991423",
+      "latitude": "13.030695",
+      "area_km2": "6782.493"
+    },
+    {
+      "district": "Mysore",
+      "state": "Karnataka",
+      "longitude": "76.49596000462535",
+      "latitude": "12.166229999999999",
+      "area_km2": "6429.064"
+    },
+    {
+      "district": "Tumkur",
+      "state": "Karnataka",
+      "longitude": "76.88264548628351",
+      "latitude": "13.419795",
+      "area_km2": "10618.67"
+    }
+  ],
+  "retrieved_utc": "2026-12-07T11:14:16Z",
+  "notes": "Monthly point estimates at district representative points. POWER grid products are modeled/reanalysis-based and are not station measurements."
+}
